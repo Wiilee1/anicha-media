@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OMSZALA — Leśna Shala & Siedlisko Ciszy</title>
+  <meta name="description" content="Omszala to ukryta wśród mchu i starych drzew przestrzeń do praktyki jogi, oddechu i głębokiego odpoczynku.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            moss: '#1A241B',
+            mossLight: '#283629',
+            bark: '#2B2520',
+            linen: '#F5F2EB',
+            oat: '#EAE5D9',
+            fern: '#5C7457',
+            dark: '#181C18',
+            muted: '#4A5048'
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-linen text-dark font-sans antialiased selection:bg-fern selection:text-white">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-linen/90 backdrop-blur-md border-b border-dark/10">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+      <a href="#" class="font-serif text-2xl tracking-[0.25em] uppercase text-dark font-medium">
+        OMSZALA
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-[11px] font-semibold tracking-[0.2em] uppercase text-muted">
+        <a href="#przestrzen" class="hover:text-dark transition-colors">Przestrzeń</a>
+        <a href="#shala" class="hover:text-dark transition-colors">Shala</a>
+        <a href="#turnusy" class="hover:text-dark transition-colors">Turnusy</a>
+        <a href="#kontakt" class="hover:text-dark transition-colors">Kontakt</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a href="#kontakt" class="px-5 py-2.5 rounded-full bg-moss text-linen text-[11px] font-semibold tracking-[0.15em] uppercase hover:bg-mossLight transition-colors">
+          Zapytaj o termin
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative min-h-[85vh] flex items-center py-16 lg:py-24 overflow-hidden bg-moss text-linen">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6 z-10">
+        <span class="text-[11px] tracking-[0.3em] uppercase text-oat/70 block">
+          Siedlisko &bull; Puszcza &amp; Cisza
+        </span>
+        <h1 class="font-serif text-5xl sm:text-7xl text-white font-normal leading-[1.03]">
+          Tam, gdzie mech<br>
+          <span class="italic text-oat/85 font-light">wycisza myśli.</span>
+        </h1>
+        <p class="text-sm sm:text-base text-oat/80 max-w-md leading-relaxed">
+          Omszala to kameralna drewniana shala i siedlisko otoczone starym lasem. Stworzone dla grup jogi, pracy z oddechem, dźwiękiem i głębokiej regeneracji z dala od pośpiechu.
+        </p>
+        <div class="pt-4 flex flex-wrap items-center gap-4">
+          <a href="#turnusy" class="px-7 py-3.5 rounded-full bg-linen text-moss text-xs font-bold tracking-[0.15em] uppercase hover:bg-oat transition-colors">
+            Zobacz kalendarz
+          </a>
+          <a href="#shala" class="px-7 py-3.5 rounded-full border border-linen/30 text-linen text-xs font-semibold tracking-[0.15em] uppercase hover:border-linen transition-colors">
+            Poznaj Shalę &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="relative aspect-[4/5] max-w-md mx-auto rounded-t-[180px] overflow-hidden border border-white/15 shadow-2xl">
+          <img src="assets/retreat-deck.jpg" alt="Drewniany taras Omszali wśród drzew i mgły" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-moss/60 via-transparent to-transparent"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Przestrzeń -->
+  <section id="przestrzen" class="py-20 lg:py-28 bg-linen border-b border-dark/10">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6">
+        <div class="rounded-2xl overflow-hidden shadow-xl aspect-[4/3]">
+          <img src="assets/dew-leaf.jpg" alt="Poranna rosa w lesie wokół Omszali" class="w-full h-full object-cover">
+        </div>
+      </div>
+      <div class="lg:col-span-6 space-y-6">
+        <span class="text-[11px] tracking-[0.3em] uppercase text-fern font-semibold block">
+          01 &bull; Filozofia Miejsca
+        </span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-dark font-normal leading-tight">
+          Rytm natury zamiast zegarka.
+        </h2>
+        <p class="text-sm sm:text-base text-muted leading-relaxed">
+          W Omszali nie przyjmujemy przypadkowych gości. Całe siedlisko oddajemy na wyłączność jednej grupie, aby uczestnicy mogli w pełni zanurzyć się w praktyce, ciszy i rozmowach przy ogniu.
+        </p>
+        <div class="grid grid-cols-2 gap-6 pt-4 border-t border-dark/10 text-xs">
+          <div>
+            <div class="font-serif text-2xl text-dark">16 miejsc</div>
+            <div class="text-muted mt-1">Kameralne pokoje z widokiem na las</div>
+          </div>
+          <div>
+            <div class="font-serif text-2xl text-dark">100% roślinna</div>
+            <div class="text-muted mt-1">Kuchnia sezonowa oparta na lokalnych plonach</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shala -->
+  <section id="shala" class="py-20 lg:py-28 bg-oat border-b border-dark/10">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10">
+      <div class="max-w-2xl mb-14 space-y-3">
+        <span class="text-[11px] tracking-[0.3em] uppercase text-fern font-semibold block">
+          02 &bull; Serce Siedliska
+        </span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-dark font-normal">
+          Shala stworzona do dźwięku i ruchu.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-linen p-8 rounded-2xl border border-dark/10">
+          <div class="text-xs font-bold tracking-[0.2em] uppercase text-fern mb-3">95 m&sup2; przestrzeni</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Dębowa podłoga pływająca</h3>
+          <p class="text-xs text-muted leading-relaxed">
+            Ciepłe, olejowane drewno na amortyzujących legarach — bezpieczne dla kolan i kręgosłupa podczas wielogodzinnej praktyki.
+          </p>
+        </div>
+
+        <div class="bg-linen p-8 rounded-2xl border border-dark/10">
+          <div class="text-xs font-bold tracking-[0.2em] uppercase text-fern mb-3">Akustyka &amp; Cisza</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Idealna pod misy i gongi</h3>
+          <p class="text-xs text-muted leading-relaxed">
+            Drewniana więźba dachowa i naturalne wygłuszenie z wełny drzewnej dają czysty, długi rezonans bez pogłosu.
+          </p>
+        </div>
+
+        <div class="bg-linen p-8 rounded-2xl border border-dark/10">
+          <div class="text-xs font-bold tracking-[0.2em] uppercase text-fern mb-3">Regeneracja</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Sauna opalana drewnem</h3>
+          <p class="text-xs text-muted leading-relaxed">
+            Tuż obok shali znajduje się leśna sauna z balią zimnej wody źródlanej i tarasem do odpoczynku pod gwiazdami.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Turnusy -->
+  <section id="turnusy" class="py-20 lg:py-28 bg-linen border-b border-dark/10">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-[11px] tracking-[0.3em] uppercase text-fern font-semibold block mb-2">
+            03 &bull; Najbliższe Wydarzenia
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-dark font-normal">
+            Kalendarz praktyk
+          </h2>
+        </div>
+        <p class="text-xs text-muted max-w-sm">
+          Organizujesz własny warsztat? Napisz do nas, aby zarezerwować cały obiekt na wyłączność.
+        </p>
+      </div>
+
+      <div class="divide-y divide-dark/10 border-t border-b border-dark/10">
+        <div class="py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-semibold text-fern uppercase tracking-widest">15–18 Maja</span>
+            <h3 class="font-serif text-2xl text-dark mt-1">Oddech &amp; Las — Warsztat Pracy z Ciałem</h3>
+            <p class="text-xs text-muted mt-1">Prowadzenie: Kasia Nowak &bull; Ostatnie 3 miejsca</p>
+          </div>
+          <a href="#kontakt" class="px-5 py-2.5 rounded-full border border-dark text-xs font-semibold uppercase tracking-wider hover:bg-dark hover:text-white transition-colors self-start sm:self-center">
+            Zapisz się
+          </a>
+        </div>
+
+        <div class="py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-semibold text-fern uppercase tracking-widest">5–8 Czerwca</span>
+            <h3 class="font-serif text-2xl text-dark mt-1">Cisza i Dźwięk — Odosobnienie z Misami</h3>
+            <p class="text-xs text-muted mt-1">Prowadzenie: Michał Kowalczyk &bull; Zapisy otwarte</p>
+          </div>
+          <a href="#kontakt" class="px-5 py-2.5 rounded-full border border-dark text-xs font-semibold uppercase tracking-wider hover:bg-dark hover:text-white transition-colors self-start sm:self-center">
+            Zapisz się
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt" class="py-20 lg:py-28 bg-moss text-linen">
+    <div class="max-w-4xl mx-auto px-6 text-center space-y-6">
+      <span class="text-[11px] tracking-[0.3em] uppercase text-oat/70 block">
+        04 &bull; Kontakt &amp; Rezerwacje
+      </span>
+      <h2 class="font-serif text-4xl sm:text-6xl text-white font-normal">
+        Porozmawiajmy o Twoim pobycie.
+      </h2>
+      <p class="text-sm text-oat/80 max-w-lg mx-auto leading-relaxed">
+        Nie używamy automatycznych koszyków. Napisz lub zadzwoń bezpośrednio, aby sprawdzić wolne terminy dla siebie lub swojej grupy.
+      </p>
+      <div class="pt-4 flex flex-wrap justify-center gap-4">
+        <a href="mailto:kontakt@omszala.pl" class="px-7 py-3.5 rounded-full bg-linen text-moss text-xs font-bold tracking-[0.15em] uppercase hover:bg-oat transition-colors">
+          kontakt@omszala.pl
+        </a>
+        <a href="tel:+48500000000" class="px-7 py-3.5 rounded-full border border-linen/30 text-linen text-xs font-semibold tracking-[0.15em] uppercase hover:border-linen transition-colors">
+          +48 500 000 000
+        </a>
+      </div>
+      <div class="pt-12 text-[11px] text-oat/50">
+        &copy; 2026 Omszala &bull; Projekt i realizacja: <a href="index.html" class="underline hover:text-white">Anicha Media</a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

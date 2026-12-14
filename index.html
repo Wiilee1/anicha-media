@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANICHA MEDIA — Świadomy Marketing, Strony WWW &amp; SEO/AI</title>
+  <meta name="description" content="Świadomy marketing, strony internetowe, social media oraz widoczność w Google i AI dla odosobnień, studiów jogi, lokalnych usług i twórców z misją.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="ANICHA MEDIA — Świadomy Marketing, Strony WWW &amp; SEO/AI">
+  <meta property="og:description" content="Tworzymy spokojne, skuteczne strony internetowe, systemy rezerwacji oraz widoczność w Google i wyszukiwarkach AI (ChatGPT, Perplexity).">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:image" content="assets/arch-portal.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data (SEO & AI Visibility) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Anicha Media",
+    "description": "Świadomy marketing, strony internetowe, systemy rezerwacji, social media oraz pozycjonowanie SEO i w wyszukiwarkach AI (GEO/AEO).",
+    "telephone": "+48664899988",
+    "email": "kontakt@anichamedia.pl",
+    "areaServed": "PL",
+    "serviceType": [
+      "Tworzenie stron internetowych",
+      "Systemy rezerwacji online",
+      "Pozycjonowanie SEO i AI (GEO/AEO)",
+      "Social Media Marketing",
+      "Identyfikacja wizualna"
+    ]
+  }
+  </script>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Syne:wght@500;600;700;800&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#111311',
+            charcoal: '#171917',
+            forest: '#151C15',
+            stone: '#F4F1EA',
+            sand: '#EAE6DD',
+            sandDark: '#D4CFC4',
+            sage: '#6D8269',
+            sageLight: '#E8EFE7',
+            gold: '#C5A880',
+            dark: '#111311',
+            darkMuted: '#333731',
+            darkSubtle: '#5A5F56'
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            script: ['Caveat', 'cursive']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-obsidian text-stone antialiased selection:bg-sage selection:text-white">
+
+  <!-- Scroll Progress Bar -->
+  <div id="scrollProgress" class="fixed top-0 left-0 h-[2px] bg-gradient-to-r from-sand to-sage z-50 transition-all duration-150" style="width: 0%"></div>
+
+  <!-- ==================== HEADER (DARK LUXURY) ==================== -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-white/10 transition-all duration-300" id="mainHeader">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      
+      <!-- Logo -->
+      <a href="#" class="group flex items-center gap-3" aria-label="ANICHA MEDIA">
+        <img src="assets/logo-full-white.png" alt="ANICHA MEDIA" class="h-11 sm:h-14 w-auto object-contain transition-transform group-hover:scale-105 duration-300">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 lg:gap-10">
+        <a href="#impermanence" class="text-[11px] font-medium tracking-[0.2em] uppercase text-stone/70 hover:text-white transition-colors">Start</a>
+        <a href="#people" class="text-[11px] font-medium tracking-[0.2em] uppercase text-stone/70 hover:text-white transition-colors">Ludzie</a>
+        <a href="#services" class="text-[11px] font-medium tracking-[0.2em] uppercase text-stone/70 hover:text-white transition-colors">Usługi</a>
+        <a href="#stories" class="text-[11px] font-medium tracking-[0.2em] uppercase text-stone/70 hover:text-white transition-colors">Historie</a>
+        <a href="#contact" class="text-[11px] font-medium tracking-[0.2em] uppercase text-stone/70 hover:text-white transition-colors">Kontakt</a>
+      </nav>
+
+      <!-- Right Action Arrow Button -->
+      <div class="flex items-center gap-4">
+        <button type="button" class="open-modal-btn w-10 h-10 rounded-full border border-white/30 flex items-center justify-center text-white hover:border-white hover:bg-white hover:text-obsidian transition-all duration-300 group" aria-label="Rozpocznij dialog">
+          <span class="group-hover:translate-x-0.5 transition-transform text-sm">&rarr;</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" id="mobileMenuToggle" class="md:hidden p-2 text-white focus:outline-none" aria-label="Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-charcoal border-b border-white/10 px-6 py-6 space-y-4">
+      <a href="#impermanence" class="block text-xs font-semibold tracking-[0.2em] uppercase text-stone/80 hover:text-white mobile-link">Start</a>
+      <a href="#people" class="block text-xs font-semibold tracking-[0.2em] uppercase text-stone/80 hover:text-white mobile-link">Ludzie</a>
+      <a href="#services" class="block text-xs font-semibold tracking-[0.2em] uppercase text-stone/80 hover:text-white mobile-link">Usługi</a>
+      <a href="#stories" class="block text-xs font-semibold tracking-[0.2em] uppercase text-stone/80 hover:text-white mobile-link">Historie</a>
+      <a href="#contact" class="block text-xs font-semibold tracking-[0.2em] uppercase text-stone/80 hover:text-white mobile-link">Kontakt</a>
+    </div>
+  </header>
+
+  <!-- ==================== 01 IMPERMANENCE (HERO SECTION) ==================== -->
+  <section id="impermanence" class="scroll-mt-24 relative min-h-[90vh] flex flex-col justify-between pt-12 pb-16 lg:pt-16 lg:pb-20 overflow-hidden bg-obsidian border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-6 space-y-8 z-10">
+          
+          <div class="reveal-fade">
+            <span class="text-[11px] tracking-[0.3em] font-semibold text-stone/50 uppercase block mb-3">
+              01 &bull; ANICHA / IMPERMANENCE
+            </span>
+            <h1 class="font-serif text-5xl sm:text-7xl lg:text-[5.5rem] text-white font-normal leading-[0.98] tracking-tight">
+              Wszystko<br>
+              się zmienia.
+            </h1>
+            <p class="font-serif italic text-3xl sm:text-4xl lg:text-5xl text-sand/80 font-light mt-3">
+              Dobre idee również powinny.
+            </p>
+          </div>
+
+          <p class="text-sm sm:text-base text-stone/70 max-w-md font-sans leading-relaxed reveal-fade delay-100">
+            Świadomy marketing dla ludzi, odosobnień i idei, które mają znaczenie. Łączymy ciszę z widocznością, a autentyczność z realnym wzrostem.
+          </p>
+
+          <!-- Scroll CTA Button -->
+          <div class="pt-4 reveal-fade delay-200">
+            <a href="#people" class="inline-flex items-center gap-3 text-xs tracking-[0.2em] uppercase text-stone/80 hover:text-white transition-colors group">
+              <span class="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center text-xs group-hover:border-white transition-colors">
+                +
+              </span>
+              <span>Przewiń, aby odkryć</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right: Architectural Arch Portal Cutout -->
+        <div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+          
+          <!-- Vertical Floating Words -->
+          <div class="hidden sm:flex flex-col justify-between py-12 mr-6 text-[9px] tracking-[0.4em] uppercase text-stone/40 select-none writing-vertical-lr rotate-180">
+            <span>Wolniej</span>
+            <span>Głębiej</span>
+            <span>Jaśniej</span>
+            <span>Razem</span>
+          </div>
+
+          <!-- The Arch Portal -->
+          <div class="arch-portal-container relative w-full max-w-md aspect-[3/4] overflow-hidden rounded-t-[200px] border border-white/15 shadow-2xl bg-charcoal">
+            <img src="assets/arch-portal.jpg" alt="Kamienny portal z widokiem na zamglone góry i taflę wody o świcie" class="arch-image w-full h-full object-cover transform scale-105 hover:scale-100 transition-transform duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/60 via-transparent to-transparent"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Bottom Pillar Ticker -->
+      <div class="mt-16 pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-[10px] sm:text-[11px] tracking-[0.35em] uppercase text-stone/40 font-medium">
+        <span>Idee</span>
+        <span>&bull;</span>
+        <span>Ludzie</span>
+        <span>&bull;</span>
+        <span>Przestrzenie</span>
+        <span>&bull;</span>
+        <span>Wpływ</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 02 PEOPLE (CHODZI O LUDZI) ==================== -->
+  <section id="people" class="scroll-mt-24 py-20 lg:py-32 bg-stone text-dark border-b border-sandDark/40">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left: Text & Values -->
+        <div class="lg:col-span-5 space-y-8">
+          
+          <div class="reveal-fade">
+            <span class="text-[11px] tracking-[0.3em] font-semibold text-darkSubtle uppercase block mb-3">
+              02 &bull; LUDZIE
+            </span>
+            <h2 class="font-serif text-4xl sm:text-6xl text-dark font-normal leading-[1.08]">
+              Chodzi o ludzi.
+            </h2>
+          </div>
+
+          <p class="text-sm sm:text-base text-darkMuted font-sans leading-relaxed reveal-fade delay-100">
+            Za każdym projektem stoi żywa, ludzka historia. Pracujemy ze świadomymi markami, nauczycielami i miejscami z duszą – ponieważ marketing staje się wartościowy tylko wtedy, gdy pozostaje głęboko ludzki.
+          </p>
+
+          <div class="reveal-fade delay-200">
+            <button type="button" class="open-modal-btn inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-dark border-b-2 border-dark pb-1 hover:text-sage hover:border-sage transition-colors">
+              Nasze podejście &rarr;
+            </button>
+          </div>
+
+          <!-- Bottom Values List -->
+          <div class="pt-8 border-t border-dark/20 grid grid-cols-2 gap-4 text-[10px] tracking-[0.25em] uppercase font-bold text-darkSubtle">
+            <div>Autentyczność</div>
+            <div>Relacje</div>
+            <div>Długofalowość</div>
+            <div>Lepszy Internet</div>
+          </div>
+
+        </div>
+
+        <!-- Right: Layered Images & Script Stamp -->
+        <div class="lg:col-span-7 relative flex items-center justify-center lg:justify-end">
+          
+          <!-- Main Photo: Woman on terrace -->
+          <div class="relative w-full max-w-lg aspect-[3/4] rounded-2xl overflow-hidden shadow-xl bg-sand">
+            <img src="assets/terrace-woman.jpg" alt="Kobieta z kubkiem na tarasie z widokiem na zamglone góry" class="w-full h-full object-cover parallax-img transition-transform duration-700">
+          </div>
+
+          <!-- Overlapping Dark Botanical Card with Script -->
+          <div class="absolute -bottom-6 -left-4 sm:left-4 bg-obsidian text-stone p-6 sm:p-8 rounded-xl shadow-2xl max-w-[240px] sm:max-w-[280px] border border-white/10 hidden sm:block reveal-fade delay-300">
+            <div class="w-10 h-10 mb-4 rounded-full overflow-hidden border border-white/20">
+              <img src="assets/botanical.jpg" alt="Gałązka" class="w-full h-full object-cover">
+            </div>
+            <div class="font-script text-2xl sm:text-3xl text-sand font-medium leading-tight mb-2">
+              Real People.<br>Real Change.
+            </div>
+            <div class="text-[9px] tracking-[0.25em] uppercase text-stone/50 font-sans">
+              Świadoma transformacja
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 03 SERVICES (NARZĘDZIA WZROSTU) ==================== -->
+  <section id="services" class="scroll-mt-24 py-20 lg:py-32 bg-forest text-stone border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+        
+        <!-- Left: Title, Philosophy & Dew Leaf Macro -->
+        <div class="lg:col-span-5 space-y-8 flex flex-col justify-between">
+          
+          <div class="space-y-6">
+            <span class="text-[11px] tracking-[0.3em] font-semibold text-stone/50 uppercase block">
+              03 &bull; USŁUGI
+            </span>
+            <h2 class="font-serif text-4xl sm:text-6xl text-white font-normal leading-[1.08]">
+              Narzędzia<br>świadomego<br>wzrostu.
+            </h2>
+            <p class="text-sm text-stone/70 font-sans leading-relaxed max-w-md">
+              Strategia, strony www, media społecznościowe, SEO oraz widoczność w silnikach AI – połączone w jeden płynny ekosystem.
+            </p>
+            <div>
+              <button type="button" class="open-modal-btn inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase text-sand hover:text-white transition-colors">
+                Poznaj usługi &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Macro Leaf Image -->
+          <div class="w-full rounded-xl overflow-hidden aspect-[16/9] border border-white/10 shadow-lg mt-8">
+            <img src="assets/dew-leaf.jpg" alt="Krople rosy na głęboko zielonym liściu" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+          </div>
+
+        </div>
+
+        <!-- Right: 5 Clean Numbered Service Rows -->
+        <div class="lg:col-span-7 divide-y divide-white/10 flex flex-col justify-center">
+          
+          <!-- 01 Strony WWW -->
+          <div onclick="openServiceInquiry('Strony Internetowe & Systemy Rezerwacji')" class="py-8 group cursor-pointer hover:bg-white/[0.03] transition-all rounded-xl px-4 -mx-4">
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="font-serif text-2xl sm:text-3xl text-white group-hover:text-sand transition-colors flex items-center gap-3">
+                <span>01 &bull; Strony Internetowe</span>
+                <span class="text-xs text-sand/60 opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
+              </span>
+              <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Design & Booking</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone/60 font-sans leading-relaxed max-w-lg">
+              Piękne, funkcjonalne i w 100% Twoje. Błyskawiczny system rezerwacji, estetyka wabi-sabi i łatwa obsługa.
+            </p>
+          </div>
+
+          <!-- 02 Social Media -->
+          <div onclick="openServiceInquiry('Social Media z Duszą & Storytelling')" class="py-8 group cursor-pointer hover:bg-white/[0.03] transition-all rounded-xl px-4 -mx-4">
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="font-serif text-2xl sm:text-3xl text-white group-hover:text-sand transition-colors flex items-center gap-3">
+                <span>02 &bull; Social Media z Duszą</span>
+                <span class="text-xs text-sand/60 opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
+              </span>
+              <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Storytelling</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone/60 font-sans leading-relaxed max-w-lg">
+              Treści, które budują zaangażowaną społeczność bez konieczności ciągłego tkwienia w telefonie i gonitwy za lajkami.
+            </p>
+          </div>
+
+          <!-- 03 SEO & AI Visibility -->
+          <div onclick="openServiceInquiry('SEO & Wyszukiwarki AI (AEO / GEO)')" class="py-8 group cursor-pointer hover:bg-white/[0.03] transition-all rounded-xl px-4 -mx-4">
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="font-serif text-2xl sm:text-3xl text-white group-hover:text-sand transition-colors flex items-center gap-3">
+                <span>03 &bull; SEO & Wyszukiwarki AI</span>
+                <span class="text-xs text-sand/60 opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
+              </span>
+              <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Organiczny zasięg</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone/60 font-sans leading-relaxed max-w-lg">
+              Bądź odnajdywany naturalnie. Pozycjonowanie w Google oraz optymalizacja pod odpowiedzi AI (ChatGPT, Perplexity, Gemini).
+            </p>
+          </div>
+
+          <!-- 04 Strategia Marki -->
+          <div onclick="openServiceInquiry('Strategia & Launch Retreatów')" class="py-8 group cursor-pointer hover:bg-white/[0.03] transition-all rounded-xl px-4 -mx-4">
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="font-serif text-2xl sm:text-3xl text-white group-hover:text-sand transition-colors flex items-center gap-3">
+                <span>04 &bull; Strategia & Launch Retreatów</span>
+                <span class="text-xs text-sand/60 opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
+              </span>
+              <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Zapełnianie miejsc</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone/60 font-sans leading-relaxed max-w-lg">
+              Przejrzystość i plan działania. Zapełnianie turnusów odosobnień i warsztatów z dużym wyprzedzeniem.
+            </p>
+          </div>
+
+          <!-- 05 Długofalowe Wsparcie -->
+          <div onclick="openServiceInquiry('Stałe Partnerstwo & Opieka')" class="py-8 group cursor-pointer hover:bg-white/[0.03] transition-all rounded-xl px-4 -mx-4">
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="font-serif text-2xl sm:text-3xl text-white group-hover:text-sand transition-colors flex items-center gap-3">
+                <span>05 &bull; Stałe Partnerstwo</span>
+                <span class="text-xs text-sand/60 opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
+              </span>
+              <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Opieka & Spokój</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone/60 font-sans leading-relaxed max-w-lg">
+              Długofalowa relacja. My dbamy o technologię i marketing, Ty skupiasz się na swoich gościach i tworzeniu.
+            </p>
+          </div>
+
+          <!-- Bottom Footer Tag -->
+          <div class="pt-6 text-[10px] tracking-[0.3em] uppercase text-stone/40 font-medium">
+            Różne ścieżki, jedna intencja.
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 04 STORIES (ODOSOBNIENIE Z GŁOSEM) ==================== -->
+  <section id="stories" class="scroll-mt-24 py-20 lg:py-32 bg-sand text-dark border-b border-sandDark/40">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      
+      <!-- Top Title -->
+      <div class="mb-12 space-y-3">
+        <span class="text-[11px] tracking-[0.3em] font-semibold text-darkSubtle uppercase block">
+          04 &bull; HISTORIE & PROJEKTY
+        </span>
+        <h2 id="storyHeadline" class="font-serif text-4xl sm:text-6xl text-dark font-normal leading-[1.08]">
+          Om Shala — studio jogi, które odnalazło swój głos.
+        </h2>
+        <p id="storySubhead" class="text-sm sm:text-base text-darkMuted font-sans max-w-xl leading-relaxed">
+          Kompleksowa strona internetowa, tożsamość wizualna i system zapisów na zajęcia jogi dla studia Om Shala prowadzonego przez Kaję.
+        </p>
+        <div class="pt-2 flex flex-wrap items-center gap-6">
+          <a id="storyLink" href="https://omshala.pl" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-dark border-b-2 border-dark pb-1 hover:text-sage hover:border-sage transition-colors">
+            Zobacz omshala.pl &rarr;
+          </a>
+          <button type="button" class="open-modal-btn inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase text-darkSubtle hover:text-dark transition-colors">
+            Zapytaj o podobny projekt
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Cinematic Landscape Image -->
+      <div class="relative w-full aspect-[16/9] lg:aspect-[21/9] rounded-2xl overflow-hidden shadow-2xl bg-charcoal mb-8">
+        <img id="mainStoryImage" src="assets/omshala-site.png" alt="Strona internetowa studia jogi Om Shala" class="w-full h-full object-cover object-top transition-opacity duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+        
+        <!-- Bottom Quote Overlay -->
+        <div class="absolute bottom-6 left-6 sm:bottom-10 sm:left-10 text-white max-w-md space-y-2">
+          <p id="storyQuote" class="font-serif italic text-lg sm:text-2xl text-stone font-light leading-snug">
+            „Więcej niż strona www. Om Shala wreszcie oddaje w sieci tę samą ciszę i spokój, które czuć u nas na macie.”
+          </p>
+          <div id="storyAuthor" class="text-[10px] sm:text-xs tracking-[0.25em] uppercase text-stone/70">
+            &mdash; Kaja, Założycielka Om Shala
+          </div>
+        </div>
+      </div>
+
+      <!-- Thumbnail Switcher & Pagination -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pt-4">
+        
+        <!-- Thumbnails -->
+        <div class="flex items-center gap-4">
+          <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark transition-all" data-index="0" aria-label="Projekt 1: Om Shala">
+            <img src="assets/omshala-site.png" alt="Om Shala" class="w-full h-full object-cover object-top">
+          </button>
+          <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark/20 hover:border-dark transition-all opacity-70 hover:opacity-100" data-index="1" aria-label="Projekt 2: Nadmorskie odosobnienie">
+            <img src="assets/project-coastal.jpg" alt="Coastal" class="w-full h-full object-cover">
+          </button>
+          <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark/20 hover:border-dark transition-all opacity-70 hover:opacity-100" data-index="2" aria-label="Projekt 3: Pracownia ceramiki">
+            <img src="assets/project-ceramic.jpg" alt="Ceramika" class="w-full h-full object-cover">
+          </button>
+        </div>
+
+        <!-- Pagination Numbers -->
+        <div class="flex items-center gap-3 text-xs tracking-[0.2em] uppercase font-bold text-dark">
+          <span id="storyPagination">01 / 03</span>
+          <button type="button" id="nextStoryBtn" class="w-8 h-8 rounded-full border border-dark flex items-center justify-center hover:bg-dark hover:text-white transition-colors" aria-label="Następna historia">
+            &rarr;
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 05 CONTACT & DIALOG (POWIEDZ NAM) ==================== -->
+  <section id="contact" class="scroll-mt-24 py-20 lg:py-32 bg-obsidian text-stone border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left: Statement & Conversation Trigger -->
+        <div class="lg:col-span-6 space-y-8">
+          <span class="text-[11px] tracking-[0.3em] font-semibold text-stone/50 uppercase block">
+            05 &bull; ROZPOCZNIJMY DIALOG
+          </span>
+
+          <h2 class="font-serif text-4xl sm:text-6xl lg:text-7xl text-white font-normal leading-[1.05]">
+            Powiedz nam,<br>
+            co chcesz zmienić.
+          </h2>
+
+          <p class="text-sm sm:text-base text-stone/70 font-sans leading-relaxed max-w-md">
+            Nowa strona www, jaśniejszy przekaz, rosnąca społeczność czy odosobnienie z misją? Z radością posłuchamy o Twojej wizji.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <button type="button" class="open-modal-btn inline-flex items-center gap-3 px-8 py-4 rounded-full bg-white text-obsidian text-xs font-bold tracking-[0.2em] uppercase hover:bg-sand transition-all duration-300 shadow-xl">
+              <span>Zacznij rozmowę (Formularz)</span>
+              <span>&rarr;</span>
+            </button>
+
+            <!-- Direct Contact Channels -->
+            <div class="pt-4 flex flex-wrap items-center gap-4 text-xs font-sans text-stone/70">
+              <a href="mailto:kontakt@anichamedia.pl" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 hover:border-white hover:text-white transition-colors">
+                <svg class="w-3.5 h-3.5 text-sand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                <span>kontakt@anichamedia.pl</span>
+              </a>
+
+              <a href="tel:+48664899988" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 hover:border-white hover:text-white transition-colors">
+                <svg class="w-3.5 h-3.5 text-sand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>+48 664 899 988</span>
+              </a>
+
+              <a href="https://wa.me/48664899988" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 hover:border-sage hover:text-sage transition-colors">
+                <span>WhatsApp &rarr;</span>
+              </a>
+            </div>
+
+            <div class="text-[10px] tracking-[0.2em] uppercase text-stone/40 pt-1">
+              Odpowiedź w 24h &bull; Zero spamu &bull; Pełne partnerstwo
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Atmospheric Photo with Handwritten Accent -->
+        <div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-md aspect-[4/5] rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-charcoal">
+            <img src="assets/mindful-portrait.jpg" alt="Uważność i ciepłe światło w pracowni" class="w-full h-full object-cover filter brightness-[0.85] contrast-[1.05]">
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+            
+            <div class="absolute bottom-8 right-8 text-right font-script text-3xl sm:text-4xl text-sand font-medium leading-tight">
+              Good Ideas<br>Change Lives
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian py-14 text-stone/60">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center justify-between gap-8 border-t border-white/10 pt-10">
+      
+      <!-- Brand & Mission -->
+      <div class="space-y-3 text-center md:text-left">
+        <a href="#" class="inline-block" aria-label="ANICHA MEDIA">
+          <img src="assets/logo-full-white.png" alt="ANICHA MEDIA" class="h-11 sm:h-14 w-auto object-contain">
+        </a>
+        <p class="text-xs text-stone/50 font-sans">
+          Conscious Ideas. Real Impact.
+        </p>
+      </div>
+
+      <!-- Links -->
+      <div class="flex flex-wrap items-center justify-center gap-8 text-[11px] font-medium tracking-[0.2em] uppercase text-stone/60">
+        <a href="#impermanence" class="hover:text-white transition-colors">Start</a>
+        <a href="#people" class="hover:text-white transition-colors">Ludzie</a>
+        <a href="#services" class="hover:text-white transition-colors">Usługi</a>
+        <a href="#stories" class="hover:text-white transition-colors">Historie</a>
+        <a href="#contact" class="hover:text-white transition-colors">Kontakt</a>
+      </div>
+
+      <!-- Socials & Copyright -->
+      <div class="flex items-center gap-6 text-xs text-stone/60">
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="hover:text-white transition-colors tracking-widest font-semibold uppercase">IG</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="hover:text-white transition-colors tracking-widest font-semibold uppercase">IN</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" class="hover:text-white transition-colors tracking-widest font-semibold uppercase">YT</a>
+        <span class="text-white/20">&bull;</span>
+        <span class="text-[11px]">&copy; 2026 Anicha Media</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE CONTACT MODAL (DARK LUXURY) ==================== -->
+  <div id="contactModal" onclick="if(event.target === this) { this.classList.remove('active'); document.body.style.overflow=''; }" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300">
+    
+    <div class="bg-charcoal border border-white/15 rounded-2xl w-full max-w-lg p-8 sm:p-10 shadow-2xl relative transform scale-95 transition-transform duration-300 text-stone" id="modalCard">
+      
+      <!-- Close Button -->
+      <button type="button" id="closeModalBtn" onclick="document.getElementById('contactModal').classList.remove('active'); document.body.style.overflow='';" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 border border-white/10 flex items-center justify-center text-stone/70 hover:text-white hover:border-white transition-all focus:outline-none cursor-pointer" aria-label="Zamknij">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <!-- Modal Header -->
+      <div class="space-y-2 mb-8">
+        <span class="text-[10px] font-bold tracking-[0.3em] uppercase text-stone/50 block">
+          Dialog & Współpraca
+        </span>
+        <h3 class="font-serif text-3xl text-white font-normal">
+          Porozmawiajmy o Twojej przestrzeni.
+        </h3>
+        <p class="text-xs text-stone/60 font-sans leading-relaxed">
+          Wypełnij 3 proste pola. Odpowiemy w ciągu 24 godzin w duchu spokoju i partnerstwa.
+        </p>
+      </div>
+
+      <!-- Form -->
+      <form id="contactForm" class="space-y-5">
+        <div>
+          <label for="clientName" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Twoje Imię</label>
+          <input type="text" id="clientName" required placeholder="np. Anna" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
+        </div>
+
+        <div>
+          <label for="clientProject" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Twój Projekt / Studio / Odosobnienie</label>
+          <input type="text" id="clientProject" required placeholder="np. Retreat w Beskidach lub Studio Jogi" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
+        </div>
+
+        <div>
+          <label for="clientContact" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Adres E-mail lub Telefon</label>
+          <input type="text" id="clientContact" required placeholder="twoj@email.com lub +48 ..." class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
+        </div>
+
+        <div>
+          <label for="clientMessage" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Krótka Wiadomość (opcjonalnie)</label>
+          <textarea id="clientMessage" rows="2" placeholder="O czym chciałbyś porozmawiać?" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors resize-none"></textarea>
+        </div>
+
+        <div class="pt-2">
+          <button type="submit" class="w-full py-4 px-6 rounded-full bg-white text-obsidian text-xs font-bold tracking-[0.2em] uppercase hover:bg-sand transition-all duration-300">
+            Wyślij zaproszenie do rozmowy &rarr;
+          </button>
+        </div>
+      </form>
+
+      <!-- Success Feedback (hidden by default) -->
+      <div id="formSuccess" class="hidden text-center py-8 space-y-4">
+        <div class="w-12 h-12 mx-auto rounded-full bg-sage/30 text-sand flex items-center justify-center text-xl font-bold">
+          ✓
+        </div>
+        <h4 class="font-serif text-2xl text-white">Dziękujemy za kontakt.</h4>
+        <p class="text-xs text-stone/60 leading-relaxed font-sans max-w-xs mx-auto">
+          Odezwaliśmy się do Ciebie serdecznie wkrótce. Twój spokój i czas są dla nas priorytetem.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

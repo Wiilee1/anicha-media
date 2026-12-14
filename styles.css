@@ -1,0 +1,285 @@
+/* ==========================================================================
+   ANICHA MEDIA — Dark Luxury & Conscious Editorial Design System
+   ========================================================================== */
+
+/* Variables */
+:root {
+  --bg-obsidian: #111311;
+  --bg-charcoal: #171917;
+  --bg-forest: #141A14;
+  --bg-stone: #F4F1EA;
+  --bg-sand: #EAE6DD;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-light: rgba(0, 0, 0, 0.12);
+  --accent-sage: #6D8269;
+  --accent-gold: #C5A880;
+}
+
+/* Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--bg-stone);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Typography Helpers */
+.font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-display {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-script {
+  font-family: 'Caveat', cursive;
+}
+
+/* Vertical Text Orientation */
+.writing-vertical-lr {
+  writing-mode: vertical-lr;
+  text-orientation: mixed;
+}
+
+/* Arch Portal Container */
+.arch-portal-container {
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s ease;
+}
+
+.arch-portal-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.85);
+}
+
+/* Scroll Reveal Animations */
+.reveal-fade {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+html.js-ready .reveal-fade:not(.is-revealed) {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.reveal-fade.is-revealed {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-fade {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Explicit High-Contrast Dark Typography & Border Helpers */
+.text-dark {
+  color: #111311 !important;
+}
+
+.text-dark-muted {
+  color: #333731 !important;
+}
+
+.text-dark-subtle {
+  color: #5A5F56 !important;
+}
+
+.border-dark {
+  border-color: #111311 !important;
+}
+
+.bg-dark {
+  background-color: #111311 !important;
+}
+
+/* ==========================================================================
+   Section 02: People (Stone Background #F4F1EA - AAA High Contrast)
+   ========================================================================== */
+#people {
+  background-color: #F4F1EA !important;
+  color: #111311 !important;
+}
+
+#people h2,
+#people .text-dark {
+  color: #111311 !important;
+}
+
+#people p,
+#people .text-dark-muted,
+#people .text-stone-600 {
+  color: #333731 !important;
+}
+
+#people .text-dark-subtle,
+#people .text-stone-500 {
+  color: #5A5F56 !important;
+}
+
+#people .border-dark {
+  border-color: #111311 !important;
+}
+
+/* ==========================================================================
+   Section 04: Stories (Sand Background #EAE6DD - AAA High Contrast)
+   ========================================================================== */
+#stories {
+  background-color: #EAE6DD !important;
+  color: #111311 !important;
+}
+
+#stories h2,
+#stories #storyHeadline,
+#stories .text-dark {
+  color: #111311 !important;
+}
+
+#stories p,
+#stories #storySubhead,
+#stories .text-dark-muted,
+#stories .text-stone-600 {
+  color: #333731 !important;
+}
+
+#stories .text-dark-subtle,
+#stories .text-stone-500 {
+  color: #5A5F56 !important;
+}
+
+#stories .border-dark {
+  border-color: #111311 !important;
+}
+
+#stories #storyPagination {
+  color: #111311 !important;
+}
+
+#stories #nextStoryBtn {
+  color: #111311 !important;
+  border-color: #111311 !important;
+}
+
+#stories #nextStoryBtn:hover {
+  background-color: #111311 !important;
+  color: #FFFFFF !important;
+}
+
+/* Parallax Image Subtle Hover Effect */
+.parallax-img {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.parallax-img:hover {
+  transform: scale(1.03);
+}
+
+/* Modal Open / Close (Completely hidden by default) */
+#contactModal {
+  display: none !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 99999 !important;
+  background-color: rgba(0, 0, 0, 0.85) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+#contactModal.active {
+  display: flex !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+#contactModal #modalCard {
+  position: relative;
+  background-color: #171917;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 1.25rem;
+  width: 100%;
+  max-width: 32rem;
+  padding: 2.5rem;
+  box-shadow: 0 25px 60px -10px rgba(0, 0, 0, 0.8);
+  transform: scale(0.95);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+#contactModal.active #modalCard {
+  transform: scale(1);
+}
+
+#closeModalBtn {
+  cursor: pointer !important;
+  z-index: 10;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111311;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D332D;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #465246;
+}
+
+/* Story Thumbnails Active State */
+.story-thumb-btn.active {
+  border-color: #111311 !important;
+  opacity: 1 !important;
+  transform: scale(1.05);
+}

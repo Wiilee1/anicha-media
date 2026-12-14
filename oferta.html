@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oferta & Cennik — ANICHA MEDIA</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#111311',
+            charcoal: '#171917',
+            forest: '#151C15',
+            stone: '#F4F1EA',
+            sand: '#EAE6DD',
+            sandDark: '#D4CFC4',
+            sage: '#6D8269',
+            gold: '#C5A880',
+            dark: '#111311',
+            darkMuted: '#333731',
+            darkSubtle: '#5A5F56'
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @media print {
+      body { background: #111311 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .no-print { display: none !important; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-stone font-sans antialiased selection:bg-sage selection:text-white">
+
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-white/10 no-print">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/logo-full-white.png" alt="ANICHA MEDIA" class="h-11 w-auto object-contain">
+      </a>
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="text-xs tracking-[0.2em] uppercase text-stone/70 hover:text-white transition-colors hidden sm:inline-block">
+          &larr; Strona główna
+        </a>
+        <button onclick="window.print()" class="px-5 py-2.5 rounded-full bg-stone text-obsidian text-xs font-bold tracking-[0.15em] uppercase hover:bg-sand transition-colors cursor-pointer">
+          Zapisz jako PDF / Drukuj
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="py-16 lg:py-24 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10">
+      <span class="text-[11px] tracking-[0.3em] font-semibold text-gold uppercase block mb-4">
+        Katalog Usług &bull; Wycena 2026
+      </span>
+      <h1 class="font-serif text-5xl sm:text-7xl text-white font-normal leading-[1.05] max-w-4xl">
+        Świadomy wzrost,<br>
+        <span class="italic text-sand/85 font-light">przejrzyste zasady.</span>
+      </h1>
+      <p class="text-sm sm:text-base text-stone/70 max-w-2xl mt-6 leading-relaxed">
+        Wszystkie kwoty podane są w wartościach <strong class="text-stone font-medium">netto (PLN)</strong>. Nie konkurujemy z masowymi agencjami — tworzymy spokojne, estetyczne i skuteczne ekosystemy dla studiów jogi, odosobnień, terapeutów i marek z misją.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3 Main Packages -->
+  <section class="py-16 lg:py-24 bg-stone text-dark border-b border-sandDark/40">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10">
+      <div class="mb-12">
+        <span class="text-[11px] tracking-[0.3em] font-semibold text-darkSubtle uppercase block mb-2">
+          01 &bull; Gotowe Ścieżki
+        </span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-dark font-normal">
+          Trzy pakiety na start i rozwój
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Start -->
+        <div class="bg-white/70 border border-dark/15 rounded-2xl p-8 flex flex-col justify-between shadow-sm">
+          <div>
+            <span class="text-[10px] tracking-[0.25em] uppercase font-bold text-sage block mb-2">Pakiet 01</span>
+            <h3 class="font-serif text-3xl text-dark mb-2">Start / Oddech</h3>
+            <p class="text-xs text-darkMuted mb-6 leading-relaxed">
+              Idealny na początek lub pod konkretny wyjazd i warsztat.
+            </p>
+            <div class="font-serif text-3xl text-dark font-semibold mb-6 pb-6 border-b border-dark/10">
+              3 500 – 4 500 zł
+            </div>
+            <ul class="space-y-3 text-xs text-darkMuted">
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Strona wizytówka (1–3 podstrony)</li>
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Prosty system zapisu (formularz / Cal.com)</li>
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Konfiguracja Wizytówki Google</li>
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Mini-zestaw szablonów w Canvie</li>
+            </ul>
+          </div>
+          <a href="index.html#contact" class="mt-8 block text-center py-3 px-4 rounded-full border border-dark text-xs font-bold tracking-[0.15em] uppercase text-dark hover:bg-dark hover:text-white transition-colors">
+            Wybieram Start
+          </a>
+        </div>
+
+        <!-- Pełna Przestrzeń -->
+        <div class="bg-obsidian text-stone border border-gold/40 rounded-2xl p-8 flex flex-col justify-between shadow-2xl relative">
+          <div class="absolute -top-3 right-6 bg-gold text-obsidian text-[9px] font-bold tracking-[0.2em] uppercase px-3 py-1 rounded-full">
+            Najczęstszy wybór
+          </div>
+          <div>
+            <span class="text-[10px] tracking-[0.25em] uppercase font-bold text-gold block mb-2">Pakiet 02</span>
+            <h3 class="font-serif text-3xl text-white mb-2">Pełna Przestrzeń</h3>
+            <p class="text-xs text-stone/70 mb-6 leading-relaxed">
+              Kompletny ekosystem gotowy na przyjmowanie gości i rezerwacji.
+            </p>
+            <div class="font-serif text-3xl text-white font-semibold mb-6 pb-6 border-b border-white/15">
+              6 500 – 9 000 zł
+            </div>
+            <ul class="space-y-3 text-xs text-stone/85">
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span> Pełna strona WWW (5–7 podstron + animacje)</li>
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span> System rezerwacji i płatności online</li>
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span> Optymalizacja SEO &amp; Wyszukiwarki AI (GEO)</li>
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span> Newsletter + automatyzacja powitalna</li>
+            </ul>
+          </div>
+          <a href="index.html#contact" class="mt-8 block text-center py-3 px-4 rounded-full bg-stone text-obsidian text-xs font-bold tracking-[0.15em] uppercase hover:bg-sand transition-colors">
+            Wybieram Przestrzeń
+          </a>
+        </div>
+
+        <!-- Stałe Partnerstwo -->
+        <div class="bg-white/70 border border-dark/15 rounded-2xl p-8 flex flex-col justify-between shadow-sm">
+          <div>
+            <span class="text-[10px] tracking-[0.25em] uppercase font-bold text-sage block mb-2">Pakiet 03</span>
+            <h3 class="font-serif text-3xl text-dark mb-2">Stałe Partnerstwo</h3>
+            <p class="text-xs text-darkMuted mb-6 leading-relaxed">
+              Miesięczna opieka: Ty prowadzisz praktykę, my dbamy o resztę.
+            </p>
+            <div class="font-serif text-3xl text-dark font-semibold mb-6 pb-6 border-b border-dark/10">
+              2 500 – 4 000 zł <span class="text-sm font-normal text-darkSubtle">/ mies.</span>
+            </div>
+            <ul class="space-y-3 text-xs text-darkMuted">
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Prowadzenie Social Media z duszą</li>
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Stałe pozycjonowanie SEO &amp; AI (artykuły)</li>
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Opieka techniczna nad stroną WWW</li>
+              <li class="flex items-start gap-2"><span class="text-sage font-bold">✓</span> Bieżąca pomoc graficzna</li>
+            </ul>
+          </div>
+          <a href="index.html#contact" class="mt-8 block text-center py-3 px-4 rounded-full border border-dark text-xs font-bold tracking-[0.15em] uppercase text-dark hover:bg-dark hover:text-white transition-colors">
+            Zapytaj o Partnerstwo
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Pricing Breakdown -->
+  <section class="py-16 lg:py-24 bg-forest text-stone border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10">
+      <div class="mb-12">
+        <span class="text-[11px] tracking-[0.3em] font-semibold text-stone/50 uppercase block mb-2">
+          02 &bull; Cennik Usług Pojedynczych
+        </span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-white font-normal">
+          Usługi podstawowe
+        </h2>
+      </div>
+
+      <div class="divide-y divide-white/10">
+        <!-- Row 1 -->
+        <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+          <div class="md:col-span-4">
+            <h3 class="font-serif text-2xl text-white">Strony Internetowe WWW</h3>
+            <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Jednorazowo</span>
+          </div>
+          <div class="md:col-span-5 text-xs text-stone/70 space-y-1.5">
+            <p><strong class="text-stone">Landing Page / Wizytówka (1–3 podstrony):</strong> 2 500 – 4 000 zł</p>
+            <p><strong class="text-stone">Pełna strona studia/marki (5–7 podstron):</strong> 4 500 – 8 000 zł</p>
+            <p><strong class="text-stone">Rozbudowany serwis + wdrożenie:</strong> 8 000 – 12 000 zł</p>
+          </div>
+          <div class="md:col-span-3 md:text-right font-serif text-2xl text-sand">
+            od 2 500 zł
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+          <div class="md:col-span-4">
+            <h3 class="font-serif text-2xl text-white">Systemy Rezerwacji</h3>
+            <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Integracja i konfiguracja</span>
+          </div>
+          <div class="md:col-span-5 text-xs text-stone/70 space-y-1.5">
+            <p><strong class="text-stone">Prosta integracja (Cal.com, Booksy, formularz):</strong> 600 – 1 200 zł</p>
+            <p><strong class="text-stone">Pełny system z płatnościami (Stripe/P24, faktury):</strong> 1 800 – 3 500 zł</p>
+          </div>
+          <div class="md:col-span-3 md:text-right font-serif text-2xl text-sand">
+            od 600 zł
+          </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+          <div class="md:col-span-4">
+            <h3 class="font-serif text-2xl text-white">Social Media „z duszą”</h3>
+            <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Abonament miesięczny</span>
+          </div>
+          <div class="md:col-span-5 text-xs text-stone/70 space-y-1.5">
+            <p><strong class="text-stone">Pakiet Spokój (8–10 postów/mies. + copywriting):</strong> 1 800 – 2 800 zł / mies.</p>
+            <p><strong class="text-stone">Pakiet Wzrost (12–16 postów, Reels, Stories, moderacja):</strong> 3 000 – 4 500 zł / mies.</p>
+          </div>
+          <div class="md:col-span-3 md:text-right font-serif text-2xl text-sand">
+            od 1 800 zł / mies.
+          </div>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+          <div class="md:col-span-4">
+            <h3 class="font-serif text-2xl text-white">SEO &amp; Wyszukiwarki AI (GEO)</h3>
+            <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Google, ChatGPT, Perplexity</span>
+          </div>
+          <div class="md:col-span-5 text-xs text-stone/70 space-y-1.5">
+            <p><strong class="text-stone">Audyt + optymalizacja startowa (Schema.org, treści):</strong> 1 500 – 3 000 zł</p>
+            <p><strong class="text-stone">Stała opieka (2–4 artykuły/mies. + monitoring AI):</strong> 1 500 – 2 800 zł / mies.</p>
+          </div>
+          <div class="md:col-span-3 md:text-right font-serif text-2xl text-sand">
+            od 1 500 zł
+          </div>
+        </div>
+
+        <!-- Row 5 -->
+        <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+          <div class="md:col-span-4">
+            <h3 class="font-serif text-2xl text-white">Pomoc Graficzna</h3>
+            <span class="text-[10px] tracking-[0.2em] uppercase text-stone/40">Branding &amp; Materiały</span>
+          </div>
+          <div class="md:col-span-5 text-xs text-stone/70 space-y-1.5">
+            <p><strong class="text-stone">Mini-identyfikacja (paleta, fonty, szablony Canva):</strong> 1 500 – 2 800 zł</p>
+            <p><strong class="text-stone">Pojedyncze materiały (plakat, PDF, ulotka):</strong> 250 – 600 zł / szt.</p>
+            <p><strong class="text-stone">Pakiet 10h wsparcia graficznego:</strong> 1 200 – 1 500 zł</p>
+          </div>
+          <div class="md:col-span-3 md:text-right font-serif text-2xl text-sand">
+            od 250 zł
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional High-Margin Services -->
+  <section class="py-16 lg:py-24 bg-sand text-dark">
+    <div class="max-w-6xl mx-auto px-6 lg:px-10">
+      <div class="mb-12">
+        <span class="text-[11px] tracking-[0.3em] font-semibold text-darkSubtle uppercase block mb-2">
+          03 &bull; Rozszerzenia Oferty
+        </span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-dark font-normal">
+          Dodatki o wysokiej wartości
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white/60 border border-dark/10 rounded-xl p-6">
+          <div class="text-xs font-bold tracking-[0.15em] uppercase text-sage mb-2">500 – 900 zł</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Wizytówka Google + Mapy</h3>
+          <p class="text-xs text-darkMuted leading-relaxed">
+            Najszybsze źródło klientów lokalnych i podstawa dla rekomendacji AI. Opcjonalnie prowadzenie: 300–500 zł/mies.
+          </p>
+        </div>
+
+        <div class="bg-white/60 border border-dark/10 rounded-xl p-6">
+          <div class="text-xs font-bold tracking-[0.15em] uppercase text-sage mb-2">800 – 1 500 zł</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Newsletter &amp; Automatyzacja</h3>
+          <p class="text-xs text-darkMuted leading-relaxed">
+            Baza mailingowa należy w 100% do klienta. Konfiguracja zapisu + sekwencja powitalna. Prowadzenie: 600–1 000 zł/mies.
+          </p>
+        </div>
+
+        <div class="bg-white/60 border border-dark/10 rounded-xl p-6">
+          <div class="text-xs font-bold tracking-[0.15em] uppercase text-sage mb-2">250 – 450 zł / mies.</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Opieka Techniczna WWW</h3>
+          <p class="text-xs text-darkMuted leading-relaxed">
+            Kopie zapasowe, aktualizacje, SSL i drobne zmiany tekstów/zdjęć (do 1h/mies.). Święty spokój przed startem zapisów.
+          </p>
+        </div>
+
+        <div class="bg-white/60 border border-dark/10 rounded-xl p-6">
+          <div class="text-xs font-bold tracking-[0.15em] uppercase text-sage mb-2">3 500 – 6 000 zł</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Launch Retreatu</h3>
+          <p class="text-xs text-darkMuted leading-relaxed">
+            Kompleksowa kampania wyjazdowa (6–8 tygodni): landing page, zapisy, seria postów i sekwencja e-mail zapełniająca turnus.
+          </p>
+        </div>
+
+        <div class="bg-white/60 border border-dark/10 rounded-xl p-6">
+          <div class="text-xs font-bold tracking-[0.15em] uppercase text-sage mb-2">350 – 550 zł</div>
+          <h3 class="font-serif text-2xl text-dark mb-2">Konsultacja / Audyt 1:1</h3>
+          <p class="text-xs text-darkMuted leading-relaxed">
+            60–90 minut rozmowy + audyt strony, IG oraz widoczności w Google i AI. Idealny pierwszy krok dla niezdecydowanych.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-obsidian py-10 text-center text-xs text-stone/50 border-t border-white/10">
+    ANICHA MEDIA &bull; Conscious Ideas. Real Impact. &bull; kontakt@anichamedia.pl
+  </footer>
+
+</body>
+</html>
