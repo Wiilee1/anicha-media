@@ -254,4 +254,38 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // 6. Campaign Variant (?v=a/b/c) & Conversion Click Tracking (Vercel Analytics + LocalStorage)
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const variant = params.get('v') || params.get('utm_campaign');
+    if (variant) {
+      sessionStorage.setItem('anicha_variant', variant);
+    }
+
+    const trackEvent = (name, extra = {}) => {
+      const activeVariant = sessionStorage.getItem('anicha_variant') || 'direct';
+      if (typeof window.va === 'function') {
+        window.va('event', { name, variant: activeVariant, ...extra });
+      }
+      const events = JSON.parse(localStorage.getItem('anicha_events') || '[]');
+      events.push({ name, variant: activeVariant, ...extra, date: new Date().toISOString() });
+      localStorage.setItem('anicha_events', JSON.stringify(events));
+    };
+
+    document.querySelectorAll('a[href^="tel:"]').forEach(el => {
+      el.addEventListener('click', () => trackEvent('phone_click'));
+    });
+    document.querySelectorAll('a[href*="wa.me"]').forEach(el => {
+      el.addEventListener('click', () => trackEvent('whatsapp_click'));
+    });
+    document.querySelectorAll('a[href^="mailto:"]').forEach(el => {
+      el.addEventListener('click', () => trackEvent('email_click'));
+    });
+    if (contactForm) {
+      contactForm.addEventListener('submit', () => trackEvent('lead_submit'));
+    }
+  } catch (err) {
+    console.warn('Analytics tracking unavailable:', err);
+  }
+
 });
