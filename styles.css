@@ -166,11 +166,49 @@ html.js-ready .reveal-fade:not(.is-revealed) {
   color: #111311 !important;
 }
 
-#stories p,
 #stories #storySubhead,
 #stories .text-dark-muted,
 #stories .text-stone-600 {
   color: #333731 !important;
+}
+
+#stories #storyQuote {
+  color: #F4F1EA !important;
+}
+
+#stories #storyAuthor {
+  color: #D4CFC4 !important;
+}
+
+#stories #storyBadge {
+  color: #E8EFE7 !important;
+}
+
+/* Calm Breathing Landscape & Minimal Animated Graphic */
+@keyframes gentleBreath {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+
+.animate-breath {
+  animation: gentleBreath 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes ringPulse {
+  0%, 100% { opacity: 0.25; transform: scale(0.96); }
+  50% { opacity: 0.6; transform: scale(1.04); }
+}
+
+.zen-ring {
+  transform-origin: center;
+  animation: ringPulse 8s ease-in-out infinite;
+}
+
+.zen-ring-delay {
+  transform-origin: center;
+  animation: ringPulse 8s ease-in-out infinite;
+  animation-delay: 2.5s;
 }
 
 #stories .text-dark-subtle,

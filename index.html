@@ -234,12 +234,19 @@
 
         </div>
 
-        <!-- Right: Layered Images & Script Stamp -->
+        <!-- Right: Serene Landscape with Subtle Animated Rings (no AI portraits) -->
         <div class="lg:col-span-7 relative flex items-center justify-center lg:justify-end">
           
-          <!-- Main Photo: Woman on terrace -->
-          <div class="relative w-full max-w-lg aspect-[3/4] rounded-2xl overflow-hidden shadow-xl bg-sand">
-            <img src="assets/terrace-woman.jpg" alt="Kobieta z kubkiem na tarasie z widokiem na zamglone góry" class="w-full h-full object-cover parallax-img transition-transform duration-700">
+          <!-- Main Landscape Photo with slow breathing motion -->
+          <div class="relative w-full max-w-xl aspect-[4/3] rounded-2xl overflow-hidden shadow-xl bg-charcoal">
+            <img src="assets/hero-mist.jpg" alt="Spokojny poranny krajobraz gór i lasu we mgle" class="w-full h-full object-cover animate-breath">
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/55 via-obsidian/10 to-transparent"></div>
+            <!-- Minimalist animated horizon rings -->
+            <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 400 300" fill="none" aria-hidden="true">
+              <circle cx="200" cy="150" r="68" stroke="#F4F1EA" stroke-opacity="0.35" stroke-width="0.75" class="zen-ring"/>
+              <circle cx="200" cy="150" r="102" stroke="#F4F1EA" stroke-opacity="0.22" stroke-width="0.6" class="zen-ring-delay"/>
+              <line x1="40" y1="220" x2="360" y2="220" stroke="#F4F1EA" stroke-opacity="0.2" stroke-width="0.6"/>
+            </svg>
           </div>
 
           <!-- Overlapping Dark Botanical Card with Script -->
@@ -390,10 +397,10 @@
           04 &bull; HISTORIE & PROJEKTY
         </span>
         <h2 id="storyHeadline" class="font-serif text-4xl sm:text-6xl text-dark font-normal leading-[1.08]">
-          Om Shala — studio jogi, które odnalazło swój głos.
+          Om Shala — nr 1 w Google i w odpowiedziach AI.
         </h2>
-        <p id="storySubhead" class="text-sm sm:text-base text-darkMuted font-sans max-w-xl leading-relaxed">
-          Kompleksowa strona internetowa, tożsamość wizualna i system zapisów na zajęcia jogi dla studia Om Shala prowadzonego przez Kaję.
+        <p id="storySubhead" class="text-sm sm:text-base text-darkMuted font-sans max-w-2xl leading-relaxed">
+          Kompleksowa strona internetowa, tożsamość wizualna, system zapisów oraz pozycjonowanie SEO/AI dla studia jogi Om Shala prowadzonego przez Kaję — dziś pierwsze miejsce w wyszukiwarce i w rekomendacjach AI.
         </p>
         <div class="pt-2 flex flex-wrap items-center gap-6">
           <a id="storyLink" href="https://omshala.pl" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-dark border-b-2 border-dark pb-1 hover:text-sage hover:border-sage transition-colors">
@@ -405,19 +412,25 @@
         </div>
       </div>
 
-      <!-- Main Cinematic Landscape Image -->
-      <div class="relative w-full aspect-[16/9] lg:aspect-[21/9] rounded-2xl overflow-hidden shadow-2xl bg-charcoal mb-8">
-        <img id="mainStoryImage" src="assets/omshala-site.png" alt="Strona internetowa studia jogi Om Shala" class="w-full h-full object-cover object-top transition-opacity duration-700">
-        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+      <!-- Main Cinematic Showcase Card (Image + High-Contrast Dark Caption Strip) -->
+      <div class="rounded-2xl overflow-hidden shadow-2xl bg-obsidian mb-8 border border-dark/10">
+        <div class="relative w-full aspect-[16/9] lg:aspect-[21/9] bg-charcoal overflow-hidden">
+          <img id="mainStoryImage" src="assets/omshala-site.png" alt="Strona internetowa studia jogi Om Shala" class="w-full h-full object-cover object-top transition-opacity duration-500">
+        </div>
         
-        <!-- Bottom Quote Overlay -->
-        <div class="absolute bottom-6 left-6 sm:bottom-10 sm:left-10 text-white max-w-md space-y-2">
-          <p id="storyQuote" class="font-serif italic text-lg sm:text-2xl text-stone font-light leading-snug">
-            „Więcej niż strona www. Om Shala wreszcie oddaje w sieci tę samą ciszę i spokój, które czuć u nas na macie.”
-          </p>
-          <div id="storyAuthor" class="text-[10px] sm:text-xs tracking-[0.25em] uppercase text-stone/70">
-            &mdash; Kaja, Założycielka Om Shala
+        <!-- Solid High-Contrast Quote Bar Below Image -->
+        <div class="bg-obsidian px-6 py-6 sm:px-10 sm:py-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-t border-white/10">
+          <div class="max-w-2xl space-y-2">
+            <p id="storyQuote" class="font-serif italic text-xl sm:text-2xl font-light leading-snug">
+              „Więcej niż strona www. Om Shala wreszcie oddaje w sieci tę samą ciszę i spokój, które czuć u nas na macie — i sama przyciąga nowych uczniów.”
+            </p>
+            <div id="storyAuthor" class="text-[10px] sm:text-xs tracking-[0.25em] uppercase">
+              &mdash; Kaja, Założycielka Om Shala
+            </div>
           </div>
+          <span id="storyBadge" class="self-start md:self-center shrink-0 inline-flex items-center px-4 py-2 rounded-full bg-sage/25 border border-sage/50 text-[10px] font-semibold tracking-[0.2em] uppercase">
+            #1 w Google &amp; AI
+          </span>
         </div>
       </div>
 
@@ -429,11 +442,11 @@
           <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark transition-all" data-index="0" aria-label="Projekt 1: Om Shala">
             <img src="assets/omshala-site.png" alt="Om Shala" class="w-full h-full object-cover object-top">
           </button>
-          <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark/20 hover:border-dark transition-all opacity-70 hover:opacity-100" data-index="1" aria-label="Projekt 2: Nadmorskie odosobnienie">
-            <img src="assets/project-coastal.jpg" alt="Coastal" class="w-full h-full object-cover">
+          <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark/20 hover:border-dark transition-all opacity-70 hover:opacity-100" data-index="1" aria-label="Projekt 2: Agroturystyka U Rodaka">
+            <img src="assets/retreat-deck.jpg" alt="Agroturystyka U Rodaka" class="w-full h-full object-cover">
           </button>
-          <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark/20 hover:border-dark transition-all opacity-70 hover:opacity-100" data-index="2" aria-label="Projekt 3: Pracownia ceramiki">
-            <img src="assets/project-ceramic.jpg" alt="Ceramika" class="w-full h-full object-cover">
+          <button type="button" class="story-thumb-btn w-20 h-14 rounded-lg overflow-hidden border-2 border-dark/20 hover:border-dark transition-all opacity-70 hover:opacity-100" data-index="2" aria-label="Projekt 3: Projekt Od Nowa">
+            <img src="assets/project-coastal.jpg" alt="Projekt Od Nowa" class="w-full h-full object-cover">
           </button>
         </div>
 
@@ -500,11 +513,11 @@
           </div>
         </div>
 
-        <!-- Right: Atmospheric Photo with Handwritten Accent -->
+        <!-- Right: Serene Botanical/Nature Visual with Handwritten Accent (no AI portrait) -->
         <div class="lg:col-span-6 relative flex justify-center lg:justify-end">
           <div class="relative w-full max-w-md aspect-[4/5] rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-charcoal">
-            <img src="assets/mindful-portrait.jpg" alt="Uważność i ciepłe światło w pracowni" class="w-full h-full object-cover filter brightness-[0.85] contrast-[1.05]">
-            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+            <img src="assets/botanical.jpg" alt="Spokojna botaniczna gałązka w miękkim świetle" class="w-full h-full object-cover filter brightness-[0.82] contrast-[1.05] animate-breath">
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/20 to-transparent"></div>
             
             <div class="absolute bottom-8 right-8 text-right font-script text-3xl sm:text-4xl text-sand font-medium leading-tight">
               Good Ideas<br>Change Lives
@@ -542,7 +555,8 @@
 
       <!-- Socials & Copyright -->
       <div class="flex items-center gap-6 text-xs text-stone/60">
-        <a href="https://instagram.com" target="_blank" rel="noopener" class="hover:text-white transition-colors tracking-widest font-semibold uppercase">IG</a>
+        <!-- Podmień link na docelowy profil Facebook, gdy będzie gotowy -->
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="hover:text-white transition-colors tracking-widest font-semibold uppercase">FB</a>
         <a href="https://linkedin.com" target="_blank" rel="noopener" class="hover:text-white transition-colors tracking-widest font-semibold uppercase">IN</a>
         <a href="https://youtube.com" target="_blank" rel="noopener" class="hover:text-white transition-colors tracking-widest font-semibold uppercase">YT</a>
         <span class="text-white/20">&bull;</span>

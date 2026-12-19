@@ -166,29 +166,32 @@ document.addEventListener('DOMContentLoaded', () => {
   // 5. Section 04 Stories Gallery Switcher
   const stories = [
     {
-      title: "Om Shala — studio jogi, które odnalazło swój głos.",
-      subhead: "Kompleksowa strona internetowa, tożsamość wizualna i system zapisów na zajęcia jogi dla studia Om Shala prowadzonego przez Kaję.",
+      title: "Om Shala — nr 1 w Google i w odpowiedziach AI.",
+      subhead: "Kompleksowa strona internetowa, tożsamość wizualna, system zapisów oraz pozycjonowanie SEO/AI dla studia jogi Om Shala prowadzonego przez Kaję — dziś pierwsze miejsce w wyszukiwarce i w rekomendacjach AI.",
       image: "assets/omshala-site.png",
-      quote: "„Więcej niż strona www. Om Shala wreszcie oddaje w sieci tę samą ciszę i spokój, które czuć u nas na macie.”",
+      quote: "„Więcej niż strona www. Om Shala wreszcie oddaje w sieci tę samą ciszę i spokój, które czuć u nas na macie — i sama przyciąga nowych uczniów.”",
       author: "— Kaja, Założycielka Om Shala",
+      badge: "#1 w Google & AI",
       link: "https://omshala.pl",
       linkText: "Zobacz omshala.pl →"
     },
     {
-      title: "Nadmorska przystań ciszy i jogi.",
-      subhead: "Kompleksowa strona internetowa i storytelling wizualny zapełniający turnusy w 14 dni od publikacji.",
-      image: "assets/project-coastal.jpg",
-      quote: "„Podejście Anicha to jak głęboki oddech. Nowa strona oddaje ducha naszego miejsca w 100%.”",
-      author: "— Marek, Założyciel Coastal Sanctuary",
+      title: "Agroturystyka „U Rodaka” — świadomy, rodzinny biznes.",
+      subhead: "Spokojne miejsce tworzone przez rodzinę z myślą o naturze i autentycznej gościnności. Pomogliśmy uporządkować komunikację, stronę i obecność w sieci tak, by oddawały ciepło gospodarzy.",
+      image: "assets/retreat-deck.jpg",
+      quote: "Rodzinna agroturystyka, w której tempo wyznacza natura — przejrzysta prezentacja w sieci ułatwia gościom odnalezienie tego miejsca i bezpośredni kontakt.",
+      author: "— Realizacja dla Agroturystyki „U Rodaka”",
+      badge: "Świadomy biznes rodzinny",
       link: "#contact",
       linkText: "Zapytaj o podobny projekt →"
     },
     {
-      title: "Kameralna pracownia ceramiki i herbaty.",
-      subhead: "Budowa tożsamości marki, harmonijne social media oraz wysoka pozycja w wyszukiwarkach AI.",
-      image: "assets/project-ceramic.jpg",
-      quote: "„Odwiedzają nas dokładnie ci ludzie, z którymi chcemy dzielić tę przestrzeń. Pięknie i skutecznie.”",
-      author: "— Anna, Właścicielka Wabi-Sabi Studio",
+      title: "Projekt „Od Nowa” — zorganizowany wyjazd.",
+      subhead: "Od pomysłu i spójnej identyfikacji, przez stronę wydarzenia i prosty system zapisów, po spokojną komunikację przed samym wyjazdem — wszystko dopięte bez chaosu.",
+      image: "assets/project-coastal.jpg",
+      quote: "Klarowny harmonogram, estetyczna oprawa i bezproblemowy proces zapisów sprawiły, że organizacja wyjazdu przebiegła lekko i z pełnym zaufaniem uczestników.",
+      author: "— Case study • Wyjazd zorganizowany",
+      badge: "Wyjazd & komunikacja",
       link: "#contact",
       linkText: "Zapytaj o podobny projekt →"
     }
@@ -200,6 +203,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const subhead = document.getElementById('storySubhead');
   const quote = document.getElementById('storyQuote');
   const author = document.getElementById('storyAuthor');
+  const badge = document.getElementById('storyBadge');
   const pagination = document.getElementById('storyPagination');
   const thumbBtns = document.querySelectorAll('.story-thumb-btn');
   const nextBtn = document.getElementById('nextStoryBtn');
@@ -220,11 +224,19 @@ document.addEventListener('DOMContentLoaded', () => {
     if (subhead) subhead.textContent = s.subhead;
     if (quote) quote.textContent = s.quote;
     if (author) author.textContent = s.author;
+    if (badge && s.badge) badge.textContent = s.badge;
     if (pagination) pagination.textContent = `0${index + 1} / 03`;
     const storyLink = document.getElementById('storyLink');
     if (storyLink && s.link) {
       storyLink.href = s.link;
       storyLink.textContent = s.linkText;
+      if (s.link.startsWith('http')) {
+        storyLink.setAttribute('target', '_blank');
+        storyLink.setAttribute('rel', 'noopener');
+      } else {
+        storyLink.removeAttribute('target');
+        storyLink.removeAttribute('rel');
+      }
     }
 
     thumbBtns.forEach((btn, i) => {
