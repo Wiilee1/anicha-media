@@ -177,21 +177,23 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       title: "Agroturystyka „U Rodaka” — świadomy, rodzinny biznes.",
-      subhead: "Spokojne miejsce tworzone przez rodzinę z myślą o naturze i autentycznej gościnności. Pomogliśmy uporządkować komunikację, stronę i obecność w sieci tak, by oddawały ciepło gospodarzy.",
-      image: "assets/retreat-deck.jpg",
-      quote: "Rodzinna agroturystyka, w której tempo wyznacza natura — przejrzysta prezentacja w sieci ułatwia gościom odnalezienie tego miejsca i bezpośredni kontakt.",
-      author: "— Realizacja dla Agroturystyki „U Rodaka”",
+      subhead: "Rodzinne gospodarstwo w Michałkowej (Góry Sowie) tworzone z szacunkiem do natury i gościnności. Przejrzysta strona internetowa i obecność w sieci oddająca ciepło gospodarzy.",
+      image: "assets/urodaka-site.png",
+      objectPosition: "object-top",
+      quote: "Rodzinna agroturystyka w Górach Sowich, w której tempo wyznacza natura — czytelna strona ułatwia gościom odnalezienie miejsca i bezpośredni kontakt.",
+      author: "— Agroturystyka „U Rodaka”, Michałkowa",
       badge: "Świadomy biznes rodzinny",
-      link: "#contact",
-      linkText: "Zapytaj o podobny projekt →"
+      link: "https://urodaka.pl",
+      linkText: "Zobacz urodaka.pl →"
     },
     {
-      title: "Projekt „Od Nowa” — zorganizowany wyjazd.",
-      subhead: "Od pomysłu i spójnej identyfikacji, przez stronę wydarzenia i prosty system zapisów, po spokojną komunikację przed samym wyjazdem — wszystko dopięte bez chaosu.",
-      image: "assets/project-coastal.jpg",
-      quote: "Klarowny harmonogram, estetyczna oprawa i bezproblemowy proces zapisów sprawiły, że organizacja wyjazdu przebiegła lekko i z pełnym zaufaniem uczestników.",
-      author: "— Case study • Wyjazd zorganizowany",
-      badge: "Wyjazd & komunikacja",
+      title: "Od-Nowa — kameralne odosobnienie i rzemiosło.",
+      subhead: "3-dniowy turnus regeneracyjny w Górach Sowich (Michałkowa): sauna, zimna rzeka, poranna joga, autorskie napary ziołowe, warsztaty stolarskie i tradycyjna kuchnia domowa.",
+      image: "assets/odnowa-sauna.jpg",
+      objectPosition: "object-center",
+      quote: "Od koncepcji i identyfikacji, przez stronę wyjazdu, po prosty system zapisów i spokojną komunikację — wszystko dopięte w spójną całość.",
+      author: "— Od-Nowa • Odosobnienie w Górach Sowich",
+      badge: "Wyjazd & rzemiosło",
       link: "#contact",
       linkText: "Zapytaj o podobny projekt →"
     }
@@ -216,6 +218,8 @@ document.addEventListener('DOMContentLoaded', () => {
       mainImage.style.opacity = '0.3';
       setTimeout(() => {
         mainImage.src = s.image;
+        mainImage.classList.remove('object-top', 'object-center');
+        mainImage.classList.add(s.objectPosition || 'object-top');
         mainImage.style.opacity = '1';
       }, 200);
     }
