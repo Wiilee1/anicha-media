@@ -122,18 +122,29 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Form submission handling & LocalStorage lead capture
+  // Form submission handling (Web3Forms + LocalStorage backup)
+  const formError = document.getElementById('formError');
   if (contactForm && formSuccess) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const submitBtn = contactForm.querySelector('button[type="submit"]');
       const originalText = submitBtn ? submitBtn.textContent : 'Wyślij zaproszenie do rozmowy →';
-      
+      const accessKey = document.getElementById('web3formsKey')?.value?.trim() || '';
+
+      if (formError) {
+        formError.classList.add('hidden');
+        formError.textContent = '';
+      }
+
       const leadData = {
+        access_key: accessKey,
+        subject: 'Nowe zapytanie ze strony Anicha Media',
+        from_name: 'Anicha Media — Formularz WWW',
         name: document.getElementById('clientName')?.value || '',
         project: document.getElementById('clientProject')?.value || '',
         contact: document.getElementById('clientContact')?.value || '',
         message: document.getElementById('clientMessage')?.value || '',
+        variant: sessionStorage.getItem('anicha_variant') || 'direct',
         date: new Date().toISOString()
       };
 
@@ -141,7 +152,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const existingLeads = JSON.parse(localStorage.getItem('anicha_leads') || '[]');
         existingLeads.push(leadData);
         localStorage.setItem('anicha_leads', JSON.stringify(existingLeads));
-        console.log('Nowe zapytanie zapisane lokalnie:', leadData);
       } catch (err) {
         console.warn('LocalStorage unavailable:', err);
       }
@@ -151,15 +161,47 @@ document.addEventListener('DOMContentLoaded', () => {
         submitBtn.disabled = true;
       }
 
-      setTimeout(() => {
-        contactForm.classList.add('hidden');
-        formSuccess.classList.remove('hidden');
-        contactForm.reset();
+      if (!accessKey || accessKey === 'TUTAJ_WKLEJ_KLUCZ_WEB3FORMS') {
+        if (formError) {
+          formError.textContent = 'Formularz wymaga jeszcze podpięcia klucza Web3Forms. Napisz bezpośrednio na kontakt@anichamedia.pl lub zadzwoń: +48 664 899 988.';
+          formError.classList.remove('hidden');
+        }
         if (submitBtn) {
           submitBtn.textContent = originalText;
           submitBtn.disabled = false;
         }
-      }, 500);
+        return;
+      }
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(leadData)
+        });
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          contactForm.classList.add('hidden');
+          formSuccess.classList.remove('hidden');
+          contactForm.reset();
+        } else {
+          throw new Error(result.message || 'Nie udało się wysłać wiadomości.');
+        }
+      } catch (err) {
+        if (formError) {
+          formError.textContent = 'Nie udało się wysłać formularza. Napisz proszę na kontakt@anichamedia.pl lub zadzwoń: +48 664 899 988.';
+          formError.classList.remove('hidden');
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.textContent = originalText;
+          submitBtn.disabled = false;
+        }
+      }
     });
   }
 

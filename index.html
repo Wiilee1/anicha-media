@@ -591,27 +591,35 @@
         </p>
       </div>
 
-      <!-- Form -->
-      <form id="contactForm" class="space-y-5">
+      <!-- Form (Web3Forms) -->
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
+        <!-- Wklej poniżej swój klucz z https://web3forms.com -->
+        <input type="hidden" name="access_key" id="web3formsKey" value="TUTAJ_WKLEJ_KLUCZ_WEB3FORMS">
+        <input type="hidden" name="subject" value="Nowe zapytanie ze strony Anicha Media">
+        <input type="hidden" name="from_name" value="Anicha Media — Formularz WWW">
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off">
+
         <div>
           <label for="clientName" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Twoje Imię</label>
-          <input type="text" id="clientName" required placeholder="np. Anna" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
+          <input type="text" id="clientName" name="name" required placeholder="np. Anna" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
         </div>
 
         <div>
           <label for="clientProject" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Twój Projekt / Studio / Odosobnienie</label>
-          <input type="text" id="clientProject" required placeholder="np. Retreat w Beskidach lub Studio Jogi" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
+          <input type="text" id="clientProject" name="project" required placeholder="np. Retreat w Beskidach lub Studio Jogi" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
         </div>
 
         <div>
           <label for="clientContact" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Adres E-mail lub Telefon</label>
-          <input type="text" id="clientContact" required placeholder="twoj@email.com lub +48 ..." class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
+          <input type="text" id="clientContact" name="contact" required placeholder="twoj@email.com lub +48 ..." class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors">
         </div>
 
         <div>
           <label for="clientMessage" class="block text-[10px] font-bold tracking-[0.2em] uppercase text-stone/60 mb-1.5">Krótka Wiadomość (opcjonalnie)</label>
-          <textarea id="clientMessage" rows="2" placeholder="O czym chciałbyś porozmawiać?" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors resize-none"></textarea>
+          <textarea id="clientMessage" name="message" rows="2" placeholder="O czym chciałbyś porozmawiać?" class="w-full bg-obsidian border border-white/15 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-stone/30 focus:outline-none focus:border-white transition-colors resize-none"></textarea>
         </div>
+
+        <p id="formError" class="hidden text-xs text-red-300 bg-red-950/50 border border-red-400/30 rounded-lg px-3 py-2 leading-relaxed"></p>
 
         <div class="pt-2">
           <button type="submit" class="w-full py-4 px-6 rounded-full bg-white text-obsidian text-xs font-bold tracking-[0.2em] uppercase hover:bg-sand transition-all duration-300">
@@ -627,7 +635,7 @@
         </div>
         <h4 class="font-serif text-2xl text-white">Dziękujemy za kontakt.</h4>
         <p class="text-xs text-stone/60 leading-relaxed font-sans max-w-xs mx-auto">
-          Odezwaliśmy się do Ciebie serdecznie wkrótce. Twój spokój i czas są dla nas priorytetem.
+          Odezwiemy się do Ciebie wkrótce. Twój spokój i czas są dla nas priorytetem.
         </p>
       </div>
 
