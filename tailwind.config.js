@@ -1,5 +1,5 @@
 module.exports = {
-  content: ['./index.html', './oferta.html', './script.js'],
+  content: ['./index.html', './oferta.html', './polityka-prywatnosci.html', './script.js'],
   theme: {
     extend: {
       colors: {
