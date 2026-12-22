@@ -46,10 +46,6 @@ body {
   font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-.font-display {
-  font-family: 'Syne', sans-serif;
-}
-
 .font-script {
   font-family: 'Caveat', cursive;
 }
@@ -160,27 +156,26 @@ html.js-ready .reveal-fade:not(.is-revealed) {
   color: #111311 !important;
 }
 
-#stories h2,
-#stories #storyHeadline,
+#stories .storyHeadline,
 #stories .text-dark {
   color: #111311 !important;
 }
 
-#stories #storySubhead,
+#stories .storySubhead,
 #stories .text-dark-muted,
 #stories .text-stone-600 {
   color: #333731 !important;
 }
 
-#stories #storyQuote {
+#stories .storyQuote {
   color: #F4F1EA !important;
 }
 
-#stories #storyAuthor {
+#stories .storyAuthor {
   color: #D4CFC4 !important;
 }
 
-#stories #storyBadge {
+#stories .storyBadge {
   color: #E8EFE7 !important;
 }
 
@@ -244,7 +239,12 @@ html.js-ready .reveal-fade:not(.is-revealed) {
 }
 
 /* Modal Open / Close (Completely hidden by default) */
+#contactModal::backdrop { background: transparent; }
+
 #contactModal {
+  max-width: none;
+  max-height: none;
+  border: 0;
   display: none !important;
   position: fixed !important;
   top: 0 !important;
@@ -265,7 +265,7 @@ html.js-ready .reveal-fade:not(.is-revealed) {
   transition: opacity 0.25s ease;
 }
 
-#contactModal.active {
+#contactModal[open] {
   display: flex !important;
   opacity: 1 !important;
   pointer-events: auto !important;
@@ -286,7 +286,7 @@ html.js-ready .reveal-fade:not(.is-revealed) {
   overflow-y: auto;
 }
 
-#contactModal.active #modalCard {
+#contactModal[open] #modalCard {
   transform: scale(1);
 }
 
@@ -320,4 +320,11 @@ html.js-ready .reveal-fade:not(.is-revealed) {
   border-color: #111311 !important;
   opacity: 1 !important;
   transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-breath, .zen-ring, .zen-ring-delay {
+    animation: none;
+    will-change: auto;
+  }
 }
