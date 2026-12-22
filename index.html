@@ -504,7 +504,10 @@
         <!-- Main Cinematic Showcase Card (Image + High-Contrast Dark Caption Strip) -->
         <div class="rounded-2xl overflow-hidden shadow-2xl bg-obsidian mb-8 border border-dark/10">
           <div class="relative w-full aspect-[16/9] lg:aspect-[21/9] bg-charcoal overflow-hidden">
-            <img src="assets/odnowa-sauna.webp" width="1200" height="896" loading="lazy" alt="Drewniana sauna i taras w Od-Nowa" class="w-full h-full object-cover object-center transition-opacity duration-500">
+            <picture>
+              <source media="(max-width: 1023px)" srcset="assets/odnowa-site-mobile.webp">
+              <img src="assets/odnowa-site.webp" width="1680" height="720" loading="lazy" alt="Strona i logo wyjazdu Od-Nowa w Górach Sowich" class="w-full h-full object-cover object-center transition-opacity duration-500">
+            </picture>
           </div>
 
           <!-- Solid High-Contrast Quote Bar Below Image -->
