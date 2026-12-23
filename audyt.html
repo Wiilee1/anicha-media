@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darmowy audyt strony, Google i AI | Anicha Media</title>
+  <meta name="description" content="Podaj adres strony. Sprawdzimy, jak widać Twoją firmę w Google i wyszukiwarkach AI, i wyślemy krótki PDF z trzema rzeczami do poprawy.">
+  <link rel="canonical" href="https://www.anichamedia.pl/audyt.html">
+  <meta property="og:title" content="Darmowy audyt strony, Google i AI | Anicha Media">
+  <meta property="og:description" content="Krótki PDF z trzema rzeczami, które warto poprawić na Twojej stronie. Bez zobowiązań.">
+  <meta property="og:url" content="https://www.anichamedia.pl/audyt.html">
+  <meta property="og:image" content="https://www.anichamedia.pl/assets/og-anicha-3.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Anicha Media">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/audyt.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <a href="/"><img src="assets/logo-full-white.png" width="816" height="492" alt="Anicha Media, strona główna"></a>
+      <a href="/">&larr; Strona główna</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="label"><b>01</b> &bull; Darmowy audyt</span>
+          <h1>Zobacz, co widać, gdy ktoś szuka <em>Twojej firmy.</em></h1>
+          <p class="lead">Podaj adres strony. Sprawdzimy ją i wyślemy Ci krótki PDF: co działa, co przeszkadza i od czego zacząć.</p>
+          <ul class="facts">
+            <li>Trzy najważniejsze poprawki, po ludzku</li>
+            <li>PDF na maila do 3 dni roboczych</li>
+            <li>Bezpłatnie i bez zobowiązań</li>
+          </ul>
+        </div>
+
+        <div class="form" id="formularz">
+          <form id="auditForm" action="https://api.web3forms.com/submit" method="POST">
+            <h2>Poproś o audyt</h2>
+            <input type="hidden" name="access_key" value="156c7746-cb54-4e40-8c3c-5973513aab88">
+            <input type="hidden" name="subject" value="Darmowy audyt: zgłoszenie ze strony">
+            <input type="hidden" name="from_name" value="Anicha Media: darmowy audyt">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field">
+              <label for="strona">Adres strony</label>
+              <input id="strona" name="strona" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" required placeholder="mojastrona.pl">
+            </div>
+            <div class="pair">
+              <div class="field">
+                <label for="firma">Nazwa firmy</label>
+                <input id="firma" name="firma" type="text" autocomplete="organization" required pattern=".*\S.*">
+              </div>
+              <div class="field">
+                <label for="miasto">Miasto <span>(jeśli działasz lokalnie)</span></label>
+                <input id="miasto" name="miasto" type="text" autocomplete="address-level2">
+              </div>
+            </div>
+            <div class="field">
+              <label for="fraza">Co klient wpisuje, żeby Cię znaleźć? <span>(opcjonalnie)</span></label>
+              <input id="fraza" name="fraza" type="text" placeholder="np. joga jawor">
+            </div>
+            <div class="pair">
+              <div class="field">
+                <label for="imie">Imię</label>
+                <input id="imie" name="name" type="text" autocomplete="given-name" required pattern=".*\S.*">
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <button type="submit">Wyślij zgłoszenie</button>
+            <p id="auditError" class="error" role="alert" hidden>Nie udało się wysłać zgłoszenia. Napisz na <a href="mailto:kontakt@anichamedia.pl">kontakt@anichamedia.pl</a> i podaj adres strony.</p>
+            <p class="note">Danych użyjemy, żeby przygotować i wysłać audyt. Nie zapisujemy Cię na listę mailową. <a href="/polityka-prywatnosci.html">Polityka prywatności</a></p>
+          </form>
+          <div id="auditDone" class="done" tabindex="-1" hidden>
+            <h2>Dziękujemy, mamy Twoje zgłoszenie.</h2>
+            <p>PDF przyjdzie na podany adres do 3 dni roboczych. Jeśli go nie widać, zajrzyj do spamu albo zadzwoń: <a href="tel:+48664899988">+48 664 899 988</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="light">
+      <div class="wrap">
+        <span class="label"><b>02</b> &bull; Co sprawdzamy</span>
+        <h2>Trzy miejsca, w których <em>szukają Cię ludzie.</em></h2>
+        <div class="what">
+          <div><h3>Twoja strona</h3><p>Czy szybko się otwiera na telefonie i czy da się zadzwonić lub zapisać bez szukania.</p></div>
+          <div><h3>Google</h3><p>Czy strona jest dla niego otwarta, co widać w wynikach i czy mówi słowami Twoich klientów.</p></div>
+          <div><h3>Wyszukiwarki AI</h3><p>Czy ChatGPT, Perplexity i Claude mogą przeczytać stronę i dowiedzieć się, co robisz i gdzie.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sample">
+      <div class="wrap">
+        <div>
+          <span class="label"><b>03</b> &bull; Przykład</span>
+          <h2>Najpierw sprawdziliśmy <em>siebie.</em></h2>
+          <p>To okładka i lista punktów z audytu anichamedia.pl. W Twoim znajdziesz jeszcze strony z tym, co poprawić i w jakiej kolejności.</p>
+        </div>
+        <img src="assets/audyt-przyklad.webp" width="1600" height="1111" loading="lazy" alt="Okładka i lista sprawdzonych punktów z audytu strony anichamedia.pl">
+      </div>
+    </section>
+
+    <section class="light">
+      <div class="wrap honest">
+        <div>
+          <span class="label"><b>04</b> &bull; Uczciwie</span>
+          <h2>Czego tu <em>nie ma.</em></h2>
+        </div>
+        <div>
+          <p>To przegląd strony głównej, a nie pełna analiza. Nie obejmuje podstron, konkurencji ani reklam. Nie obiecujemy pozycji w Google.</p>
+          <p>Poprawki możesz wprowadzić samodzielnie. Jeśli wolisz oddać je nam, najpierw dostaniesz zakres i cenę na piśmie. <a href="/oferta.html">Zobacz cennik</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a href="/">Anicha Media</a>
+      <a href="/oferta.html">Oferta</a>
+      <a href="mailto:kontakt@anichamedia.pl">kontakt@anichamedia.pl</a>
+      <a href="tel:+48664899988">+48 664 899 988</a>
+      <a href="/polityka-prywatnosci.html">Polityka prywatności</a>
+    </div>
+  </footer>
+
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script src="assets/audyt.js"></script>
+</body>
+</html>
